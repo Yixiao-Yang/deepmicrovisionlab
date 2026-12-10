@@ -17,6 +17,7 @@ Our work integrates **signal processing**, **machine learning**, and **computati
 - **Photon-/dose-limited imaging**: robust algorithms and uncertainty-aware inference
 
 ## News
+- (2026-12) Optics Express Accepted × 1: titled Reference-Guided Complex-Valued Dataset and Network Construction for Single-Shot Phase Retrieval. Congratulations to Chen Long! 🎉
 - (2026-09) Selected for the Chinese Institute of Electronics' Young Talent Support Program! 🎉
 - (2026-08) Awarded a National Natural Science Foundation of China (NSFC) grant for young scholars (Category C)! 🎉
 - (2026-05) IEEE ICIP 2026 Accepted × 1: New Advances in Fractional Fourier Ptychography. Congratulations to Haoyuan! 🎉
