@@ -35,12 +35,12 @@ Xudong Zhao, Qi Ming* , **Yixiao Yang*** , Wenshuai Hu, Wei Li, Ran Tao.
 *IEEE Transactions on Geoscience and Remote Sensing*, 2025.  
 [[DOI]](https://doi.org/10.1109/tgrs.2025.3638009)
 
-Zhiyi Zhang, **Yixiao Yang*** , Xudong Zhao, Ran Tao* .  
+Zhiyi Zhang, **Yixiao Yang*** , Xudong Zhao, Ran Tao*.  
 **Deep Physically Parameterized All-in-One Network for Lens-Free Microscopy Imaging**.  
 *IEEE Journal of Selected Topics in Signal Processing*, 2025.  
 [[DOI]](https://doi.org/10.1109/jstsp.2025.3620707)
 
-Xiaodong Yang, **Yixiao Yang*** , Ziyang Li, Zhengjun Liu, Ran Tao* .  
+Xiaodong Yang, **Yixiao Yang*** , Ziyang Li, Zhengjun Liu, Ran Tao*.  
 **Blind Single-Shot Phase Retrieval Based on a Self-Supervised Physics-Adaptive Neural Network**.  
 *Optics Express*, 2025.  
 [[DOI]](https://doi.org/10.1364/oe.559847)
