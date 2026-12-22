@@ -16,7 +16,7 @@ Publications of the **Deep MicroVision Lab** focus on cryo-electron microscopy, 
 
 ## 2026
 
-Long Chen, **Yixiao Yang***, Ziyang Li, Zhengjun Liu, Ran Tao*. 
+Long Chen, **Yixiao Yang***, Ziyang Li, Zhengjun Liu, Ran Tao*.   
 **Reference-guided complex-valued dataset and network construction for single-shot phase retrieval**. 
 *Optics Express*, 2026.
 [[DOI]](https://doi.org/10.1364/OE.619477)
