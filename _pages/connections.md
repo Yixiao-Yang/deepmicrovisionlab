@@ -5,74 +5,30 @@ permalink: /connections/
 author_profile: true
 ---
 
+Our collaborations connect signal processing and optical microscopy at Beijing Institute of Technology with electron microscopy and structural biology at the National University of Singapore.
 
-The **Deep MicroVision Lab** actively collaborates with leading research groups in signal processing, computational imaging, and AI for science. Our collaborations focus on advancing theoretical foundations and practical algorithms for next-generation imaging systems.
+## Multidimensional Information and Signal Processing Laboratory
 
----
+**Ran Tao · Beijing Institute of Technology** · [Laboratory website](https://fdss.bit.edu.cn/)
 
-## 🔬 Multidimensional Information and Signal Processing Laboratory  
-**Beijing Institute of Technology**  
-Led by **Professor Ran Tao**
+Our teams work together on fractional Fourier methods, computational microscopy and inverse problems. We also co-supervise [graduate students]({{ '/people/' | relative_url }}).
 
-🌐 https://fdss.bit.edu.cn/
+Selected work: [Single-shot phase retrieval](https://doi.org/10.1109/TSP.2024.3423784) and [lens-free microscopy](https://doi.org/10.1109/JSTSP.2025.3620707).
 
-The Multidimensional Information and Signal Processing Laboratory is internationally recognized for pioneering contributions in signal processing theory, fractional domain signal processing, and electromagnetic sensing.  
+## Duane Loh Laboratory
 
-Our collaboration focuses on:
+**Duane Loh · National University of Singapore** · [NUS profile](https://www.dbs.nus.edu.sg/staffs/duane-loh/)
 
-- Fractional domain signal processing  
-- Computational microscopy  
-- Computational imaging and inverse problems  
-- Physics-informed learning methods  
-- Advanced signal processing theory  
+We study how physical models of electron image formation can inform computational reconstruction, from phase retrieval in cryo-EM to phase contrast in transmission electron microscopy.
 
-This collaboration supports joint research projects, student co-supervision, and theoretical developments in imaging science.
+Selected work: [Reaching the limits of phase contrast in transmission electron microscopy](https://doi.org/10.14293/APMC13-2025-0304) · APMC, 2025.
 
----
+## Yong Zi Tan Research Group
 
-## 🔬 Duane Loh Laboratory  
-**National University of Singapore**  
-Led by **Associate Professor Duane Loh**
+**Yong Zi Tan · National University of Singapore** · [Tan Lab members](https://www.tyzlab.com/currentmembers)
 
-🌐 https://www.dbs.nus.edu.sg/staffs/duane-loh/
+Together with the Loh and Tan groups, we investigate whether phase recovery can help distinguish different particle views in noisy cryo-EM images.
 
-The collaboration with Associate Professor Duane Loh’s group focuses on interdisciplinary research at the interface of computational methods and biological imaging.  
+Selected work: [Can computational phase retrieval help 2D classification in cryo-EM?](https://doi.org/10.14293/APMC13-2025-0390) · APMC, 2025.
 
-Key collaborative directions include:
-
-- Cryo-electron microscopy image reconstruction  
-- Imaging for biological systems  
-- AI for science    
-- Cross-disciplinary applications of machine learning in imaging  
-
----
-
-## 🔬 Yong Zi Tan Research Group  
-**National University of Singapore**  
-Led by **Assistant Professor Yong Zi Tan**
-
-🌐 https://www.tyzlab.com/currentmembers
-
-We collaborate with Assistant Professor Yong Zi Tan’s group on advanced imaging methodologies and structural analysis.
-
-Collaborative topics include:
-
-- Cryo-electron microscopy techniques  
-- High-resolution structural imaging  
-- Image reconstruction algorithms  
-- Computational analysis of biological structures  
-
----
-
-## Research Partnership
-
-We welcome collaboration opportunities in:
-
-- Cryo-electron microscopy
-- Computational imaging
-- Signal processing
-- Machine learning for scientific discovery
-- Inverse problems and optimization
-
-Please contact **Dr. Yixiao Yang** for collaboration inquiries.
-
+For collaboration inquiries, contact [Yixiao Yang](mailto:yangyixiao@bit.edu.cn).
