@@ -14,11 +14,11 @@ This list includes work by lab members and earlier publications by Yixiao Yang. 
 ### 2026
 
 Long Chen, <strong>Yixiao Yang</strong><sup>&#42;</sup>, Ziyang Li, Zhengjun Liu, Ran Tao<sup>&#42;</sup>.<br>
-**Reference-guided complex-valued dataset and network construction for single-shot phase retrieval**. 
+**Reference-guided complex-valued dataset and network construction for single-shot phase retrieval**.<br>
 *Optics Express*, 34(26), 49990–50005 (2026).<br>
 [[DOI]](https://doi.org/10.1364/oe.619477)
 
-Xiaonan Wang, Xu Chen, <strong>Yixiao Yang</strong>, Ran Tao.<br>
+Xiaonan Wang, Xu Chen, <strong>Yixiao Yang</strong><sup>&#42;</sup>, Ran Tao.<br>
 **A Review of Numerical Simulation Methods for Near-Field Diffraction in Computational Imaging: A Geometric Flexibility Perspective**.<br>
 *Journal of Beijing Institute of Technology*, 35(4), 377–393 (2026).<br>
 [[DOI]](https://doi.org/10.15918/j.jbit1004-0579.2026.042) · [Journal page](https://journal.bit.edu.cn/jbit/article/doi/10.15918/j.jbit1004-0579.2026.042)

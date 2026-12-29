@@ -12,15 +12,17 @@ pi_home: true
 <span lang="zh-CN">物理智能成像实验室</span>
 </section>
 
-At Beijing Institute of Technology (BIT), we study how to recover information that a microscope cannot measure directly. We combine models of light and electron propagation with machine learning to reconstruct images from limited or noisy measurements.
+We develop **physics-informed imaging methods** for unknown degradations and extreme measurement conditions. By combining physical priors, differentiable simulation and data-driven learning, we build implicit surrogates for the imaging process. Our goal is to reconstruct images reliably when the forward model is uncertain, noise obscures the signal or measurements are scarce.
 
-The lab is led by [Yixiao Yang]({{ '/people/' | relative_url }}) in the School of Information and Electronics.
+In optical microscopy and cryo-electron microscopy, we explore how algorithms can perform the functions of **lenses, phase plates and chromatic aberration correctors**. Our broader aim is to enable high-precision sensing for physical AI.
+
+The lab is led by [Yixiao Yang]({{ '/people/' | relative_url }}) in the School of Information and Electronics at Beijing Institute of Technology (BIT).
 
 <h2>Research directions</h2>
 <div class="pi-grid">
-<a href="{{ '/research/' | relative_url }}#imaging"><b>01 ↗</b><strong>Computational imaging</strong><span>How can we recover phase when a camera records only intensity?</span></a>
-<a href="{{ '/research/' | relative_url }}#microscopy"><b>02 ↗</b><strong>Computational microscopy</strong><span>How can a lens-free microscope adapt to changes in the optical setup?</span></a>
-<a href="{{ '/research/' | relative_url }}#cryo"><b>03 ↗</b><strong>AI for cryo-EM</strong><span>Which features survive low-dose imaging and help distinguish particle views?</span></a>
+<a href="{{ '/research/' | relative_url }}#imaging"><b>01 ↗</b><strong>Imaging under model uncertainty</strong><span>How can we recover an image when the instrument behaves differently from our model?</span></a>
+<a href="{{ '/research/' | relative_url }}#microscopy"><b>02 ↗</b><strong>Optical functions in software</strong><span>Which functions of a lens, phase plate or aberration corrector can an algorithm perform?</span></a>
+<a href="{{ '/research/' | relative_url }}#cryo"><b>03 ↗</b><strong>AI for low-dose cryo-EM</strong><span>Can we distinguish particle views when the electron dose is too low for a clear image?</span></a>
 </div>
 
 [Browse publications]({{ '/publications/' | relative_url }}) · [Explore opportunities]({{ '/join/' | relative_url }})

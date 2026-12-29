@@ -5,37 +5,36 @@ permalink: /research/
 author_profile: true
 ---
 
-Our work starts with the measurement. We model how an instrument forms an image, identify what the detector leaves out, and test which features a reconstruction can recover reliably.
+We study how to reconstruct images when the imaging model is incomplete and how to perform optical functions in software. In low-dose cryo-electron microscopy (cryo-EM), we test whether these methods preserve the structural information scientists need.
 
-<h2 class="pi-direction" id="imaging"><span>01</span> Physics-informed computational imaging</h2>
+<h2 class="pi-direction" id="imaging"><span>01</span> Imaging under model uncertainty</h2>
 
-An optical detector measures intensity. Recovering the phase of a wave from a single image requires additional information. We study how to combine diffraction models with learned priors while keeping the reconstruction consistent with the measured intensity.
+In lens-free microscopy, even a small error in the sample-to-sensor distance changes the predicted diffraction pattern. A reconstruction algorithm can mistake that mismatch for structure in the sample. A network trained on a single setup may also fail when the setup changes.
 
-We use fractional Fourier transforms to analyze propagation and investigate how reconstruction algorithms respond to uncertain imaging parameters. For complex-valued objects, we also study how the choice of training data affects the recovery of amplitude and phase.
+We are developing **implicit physics surrogates** that learn the parts of the imaging process we cannot model precisely. We combine known propagation physics with differentiable simulation and learn from the measurements themselves. Our aim is to estimate the unknown degradation and recover the image together, even with few or noisy observations.
 
-**Selected work**
+**Related publications**
 
 - [Single-shot phase retrieval from a fractional Fourier perspective](https://doi.org/10.1109/TSP.2024.3423784) · IEEE TSP, 2024
 - [Self-supervised blind phase retrieval](https://doi.org/10.1364/OE.559847) · Optics Express, 2025
 - [Reference-guided construction of complex-valued training data](https://doi.org/10.1364/OE.619477) · Optics Express, 2026
 
-<h2 class="pi-direction" id="microscopy"><span>02</span> Computational microscopy and imaging instruments</h2>
+<h2 class="pi-direction" id="microscopy"><span>02</span> Optical functions in software</h2>
 
-In a lens-free microscope, the distance between the sample and sensor changes the diffraction pattern. We study how to represent these physical parameters in reconstruction algorithms and how to choose a propagation model for a given field of view and sampling grid.
+A camera records intensity, but focusing a wave numerically also requires its phase. In lens-free microscopy, we study how to recover both amplitude and phase from diffraction patterns and propagate the reconstructed wave back to the sample plane.
 
-Our interests include coherent diffraction imaging, ptychography, hyperspectral microscopy and portable instruments. A common question is how the optical design affects the spatial and spectral detail that can be recovered.
+We are exploring **virtual optical elements** that act on reconstructed waves. Can a digital phase plate enhance contrast in an electron micrograph? Can computational correction compensate for wavelength-dependent defocus in broadband microscopy? We study how the recorded measurements limit what each operation can recover.
 
-**Selected work**
+**Related publications**
 
 - [Snapshot coherent diffraction imaging](https://doi.org/10.1364/OL.537909) · Optics Letters, 2024
 - [A physically parameterized network for lens-free microscopy](https://doi.org/10.1109/JSTSP.2025.3620707) · IEEE JSTSP, 2025
-- [A review of near-field diffraction models](https://journal.bit.edu.cn/jbit/article/doi/10.15918/j.jbit1004-0579.2026.042) · Journal of Beijing Institute of Technology, 2026
 
-<h2 class="pi-direction" id="cryo"><span>03</span> AI for cryo-electron microscopy</h2>
+<h2 class="pi-direction" id="cryo"><span>03</span> AI for low-dose cryo-EM</h2>
 
-Biological specimens are sensitive to electron exposure. At low doses, individual frames are noisy and particle views can be hard to distinguish. We investigate which image information can be recovered from a single exposure and how that information affects downstream analysis.
+Limiting electron exposure protects sensitive specimens but leaves individual images noisy. We study how much phase information we can recover from a single exposure and whether combining frames helps us reconstruct the electron wave leaving the specimen.
 
-We study the contrast transfer function, phase recovery, noise and motion. We evaluate reconstructed images on tasks such as two-dimensional particle classification.
+We use **two-dimensional particle classification** to test whether reconstruction preserves differences between particle views. This gives us a way to assess whether an apparent improvement in contrast also helps scientists group images of particles in similar orientations.
 
 **Conference contributions**
 
