@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Deep MicroVision Lab"
+title                    : "PI³ Lab @ BIT"
 title_separator          : "-"
-name: "Deep MicroVision Lab"
-description: "Deep MicroVision Lab at Beijing Institute of Technology"
+name: "PI³ Lab @ BIT"
+description: "Physics-Informed Intelligent Imaging Laboratory at Beijing Institute of Technology · Computational Imaging & AI for Science"
 
 url: "https://yixiao-yang.github.io"
 baseurl: "/deepmicrovisionlab"

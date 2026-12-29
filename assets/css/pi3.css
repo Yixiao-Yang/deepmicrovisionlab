@@ -1,0 +1,16 @@
+#site-nav .pi-logo{vertical-align:middle;margin-right:.45rem;background:white;border-radius:5px}
+#site-nav .masthead__menu-item--lg a{white-space:nowrap}
+.pi-banner{background:#0a2345 url("../../images/pi-wave.svg") right center/auto 100% no-repeat;color:white;padding:2rem;border-radius:16px;margin:0 0 1.3rem;isolation:isolate;position:relative;overflow:hidden}
+.pi-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a2345 35%,#0a2345e6 57%,transparent)}
+.archive .pi-banner h1{color:white;font-size:clamp(1.6rem,3.2vw,2.4rem);max-width:73%;margin:.65rem 0;line-height:1.13;letter-spacing:-.035em;text-wrap:balance}
+.archive .pi-banner p{font-weight:bold;color:#73efe1;font-size:.85rem;margin:0}
+.pi-banner span{letter-spacing:.15em;font-size:.85rem}
+.pi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1.25rem}
+.archive .pi-grid a{display:flex;flex-direction:column;gap:.55rem;background:#f1f7fc;border:1px solid #d9e8f2;border-radius:12px;padding:1rem;text-decoration:none;color:#0a2345;line-height:1.35}
+.archive .pi-grid a:hover,.archive .pi-grid a:focus-visible{border-color:#008981;background:#e2f7f5}
+.pi-grid b,.pi-direction span{color:#007571;font-size:.85rem;letter-spacing:.09em}
+.pi-grid span{font-size:.85rem;color:#304c64}
+.pi-direction{scroll-margin-top:6rem}
+.pi-direction span{padding-right:.5rem}
+html[data-theme="dark"] .pi-direction span{color:#68d8ca}
+@media(max-width:850px){.pi-grid{grid-template-columns:1fr}.pi-banner{padding:1.25rem}.pi-banner:before{background:linear-gradient(90deg,#0a2345 15%,#0a2345dd 72%,#0a234566)}.archive .pi-banner h1{max-width:95%}}

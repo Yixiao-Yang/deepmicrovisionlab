@@ -26,4 +26,4 @@ Email **Yixiao Yang** at [yangyixiao@bit.edu.cn](mailto:yangyixiao@bit.edu.cn). 
 - A short paragraph about your research interests and how they relate to our work.
 - Optional links to papers, code or projects.
 
-Suggested subject line: `[Deep MicroVision Lab] Application - Name - Position`
+Suggested subject line: `[PI³ Lab @ BIT] Application - Name - Position`
